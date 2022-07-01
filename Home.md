@@ -1,0 +1,26 @@
+TAPE ERBVHRBRHFBR;R'
+VVVTB
+RDF
+FBwrevew@!#@!t#ewv#$
+2
+4R3
+ 4B
+
+B6GE
+
+56Y464H
+6666
+4JJ7
+65
+3564
+6$
+64
+64J
+6J
+6
+45
+466
+6J7
+J6
+6
+H
